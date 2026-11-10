@@ -1,0 +1,83 @@
+{
+  "file": "ЛР2_вариант10_4части.circ",
+  "sha256": "7997b265b44ab85e5aa27874c575816a9c3230cdf61a7e308f2a819c220031f0",
+  "tests": [
+    {
+      "test": "file structure / embedded firmware / inverter counts",
+      "cases": 1,
+      "status": "PASS"
+    },
+    {
+      "test": "all control words at both clock levels",
+      "cases": 131072,
+      "status": "PASS"
+    },
+    {
+      "test": "Part2 full PC wrap / fixed 16-cycle NOP / passive registers",
+      "cases": 256,
+      "status": "PASS"
+    },
+    {
+      "test": "NOP and all unassigned opcodes",
+      "cases": 160,
+      "status": "PASS"
+    },
+    {
+      "test": "independent LOAD / ADD / SUB with all initial operands",
+      "cases": 768,
+      "status": "PASS"
+    },
+    {
+      "test": "OUT preserves A and B",
+      "cases": 16,
+      "status": "PASS"
+    },
+    {
+      "test": "POST with all initial A/B states",
+      "cases": 256,
+      "status": "PASS"
+    },
+    {
+      "test": "all JMP targets from five source addresses",
+      "cases": 80,
+      "status": "PASS"
+    },
+    {
+      "test": "start at JMP / consecutive JMP instructions",
+      "cases": 1,
+      "status": "PASS"
+    },
+    {
+      "test": "JMP followed by LOAD with arbitrary accumulator",
+      "cases": 256,
+      "status": "PASS"
+    },
+    {
+      "test": "separate command steps for consecutive JMPs",
+      "cases": 4,
+      "status": "PASS"
+    },
+    {
+      "test": "PC FF -> 00 wrap",
+      "cases": 1,
+      "status": "PASS"
+    },
+    {
+      "test": "reset at 64 phases / held reset / restart",
+      "cases": 64,
+      "status": "PASS"
+    },
+    {
+      "test": "600 manual microsteps / stop after every step",
+      "cases": 600,
+      "status": "PASS"
+    },
+    {
+      "test": "all sheets load / bus widths / rendering",
+      "cases": 9,
+      "status": "PASS"
+    }
+  ],
+  "total_cases": 133544,
+  "status": "PASS"
+}
